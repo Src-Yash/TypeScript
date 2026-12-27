@@ -15,3 +15,5 @@ Important features of TypeScript
 - Enums
 - Better IDE autocomplete
 - Improved code maintainability
+- type checking  
+- consistency 
