@@ -1,0 +1,17 @@
+TypeScript is a superset of JavaScript, meaning all valid JavaScript code is also valid TypeScript code.
+1. Problems with JavaScript
+Before TypeScript, developers faced several challenges:
+1. No static typing: JavaScript allows variables to hold different types of values, which can cause unexpected errors.
+2. Runtime errors: Many mistakes are discovered only when the code executes.
+3. Difficult debugging: Finding errors in large JavaScript applications can be challenging.
+4. Poor scalability: Managing large projects with multiple developers becomes difficult.
+5. Limited IDE support: JavaScript provides less type-related autocomplete and error detection
+
+Important features of TypeScript
+- Static type checking
+- Interfaces
+- Classes and inheritance
+- Generics
+- Enums
+- Better IDE autocomplete
+- Improved code maintainability
