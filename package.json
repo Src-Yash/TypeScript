@@ -1,0 +1,24 @@
+{
+  "name": "typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node dist/main.ts",
+    "dev": "npx tsc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Src-Yash/TypeScript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Src-Yash/TypeScript/issues"
+  },
+  "homepage": "https://github.com/Src-Yash/TypeScript#readme",
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}
