@@ -17,3 +17,9 @@ Important features of TypeScript
 - Improved code maintainability
 - type checking  
 - consistency 
+
+type inferencing it undertand basic or default data types by itself.
+
+Type Annotation
+Type annotation means explicitly telling TypeScript what type of data a variable should hold.\
+let variableName: type = value;
