@@ -24,7 +24,9 @@ Type Annotation
 Type annotation means explicitly telling TypeScript what type of data a variable should hold.\
 let variableName: type = value;
 
-Unknown and anyy=
+Unknown and any -> 
+Type Safety: unknown is a type-safe alternative that requires type checks or assertions before use, while any completely disables type checking 
+and allows any operation on it. 
 
 type narrowing-
 the process by which TypeScript reduces a variable's type from a broader type to a more specific type based on conditions or checks
@@ -32,3 +34,4 @@ the process by which TypeScript reduces a variable's type from a broader type to
 typeGuards
 technique in TypeScript used to check the type of a variable at runtime so that TypeScript can narrow 
 its type within a particular block of code.
+
